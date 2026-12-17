@@ -5,7 +5,7 @@
   const header = get('header');
   const hero = get('.hero');
   const ko = document.documentElement.lang === 'ko';
-  const koreanOriginConfirmed = false;
+  const koreanOriginConfirmed = true;
   if (koreanOriginConfirmed) {
     get('.source span', hero).textContent = ko ? '한국에서 만드는 마스크' : 'Made in Korea';
   }
